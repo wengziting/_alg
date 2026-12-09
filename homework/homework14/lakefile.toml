@@ -1,0 +1,15 @@
+name = "LeanProject"
+defaultTargets = ["Lambda", "Hilbert", "Crypto", "cryptotest"]
+
+[[lean_lib]]
+name = "Lambda"
+
+[[lean_lib]]
+name = "Hilbert"
+
+[[lean_lib]]
+name = "Crypto"
+
+[[lean_exe]]
+name = "cryptotest"
+root = "CryptoTest"
