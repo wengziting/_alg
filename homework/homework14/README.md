@@ -1,3 +1,5 @@
+## 使用[claude](https://claude.ai/share/2c9e8330-abde-4715-93b0-c1d2d301f13a)
+
 ## LeanProject — Lean 4(v4.15.0,僅用核心庫,不需 Mathlib)
 
 Build: `lake build` (everything), `lake exe cryptotest < input` (crypto cross-check).
